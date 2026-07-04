@@ -1,0 +1,36 @@
+# Build outputs
+Objects/
+Listings/
+
+# Compiled outputs
+*.o
+*.d
+*.lst
+*.map
+*.hex
+*.bin
+*.axf
+*.crf
+*.dep
+*.pack
+
+# IDE files
+*.uvoptx
+*.uvguix
+
+# CubeMX generated files - ignore all of Core and Drivers
+Core/
+Drivers/
+startup_stm32f103xb.s
+*.ioc
+.mxproject
+Middlewares/
+
+# But track these specific directories
+!Core/
+!HardWare/
+!MDK-ARM/
+
+# In MDK-ARM, only keep the project file
+MDK-ARM/*
+!MDK-ARM/SmartWatch.uvprojx
